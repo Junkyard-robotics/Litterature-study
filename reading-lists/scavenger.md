@@ -14,10 +14,10 @@ A photo finds the product. Matching it to an exact CAD model is still weak.
 
 Product pages carry structured data. Language models can extract the rest, but values need a cross-check.
 
-- [WDC PAVE](https://arxiv.org/abs/2403.02130): Uses language models to extract and normalise product attributes from offers; GPT-4 reaches 91% F1.
+- [WDC PAVE](https://arxiv.org/abs/2403.02130): Introduces WDC-PAVE, a manually verified benchmark of product offers from 59 schema.org-annotated websites for extracting and normalizing attribute values, and tests GPT-3.5 and GPT-4 with zero-shot and few-shot prompts (example values, similar demonstrations) on direct extraction, extraction with normalization, and normalization alone. GPT-4 beats fine-tuned PLM baselines and is strongest at name expansion and string wrangling.
 - [ExtractGPT](https://arxiv.org/abs/2310.12537): Compares prompts for attribute extraction; best average F1 is 85%.
 - [Beyond Exact Match](https://arxiv.org/abs/2607.22949): Shows that the scoring method changes results more than the model does, and that labels are noisy.
-- [Amazon Berkeley Objects](https://arxiv.org/abs/2110.06199): 147,702 product listings with metadata and 7,953 3D models.
+- [Amazon Berkeley Objects](https://arxiv.org/abs/2110.06199): ABO is a dataset built from Amazon product listings: 147,702 listings with up to 18 metadata attributes, 398,212 catalog images, and 7,953 artist-made 3D models with physically-based materials for household objects. The authors use it to benchmark single-view 3D reconstruction transfer from ShapeNet, spatially-varying material estimation, and multi-view object retrieval.
 - [schema.org Product](https://schema.org/Product): Standard fields for weight, size and material on product pages.
 - [Google product data rules](https://support.google.com/merchants/answer/6386198): Google Merchant Center rules for the structured data that shops publish on product pages.
 - [IKEA-Manual](https://cs.stanford.edu/~rcwang/projects/ikea_manual/): 102 IKEA objects with parts and assembly plans.
@@ -49,8 +49,8 @@ Short vocabularies attached to parts carry over between objects. Existing ones d
 - [GAPartNet](https://arxiv.org/abs/2211.05272): Labels actionable parts such as hinges, sliders, handles and lids across object categories.
 - [PartAfford](https://arxiv.org/abs/2202.13519): Finds which part gives an object its use, with little supervision.
 - [3D AffordanceNet](https://arxiv.org/abs/2103.16397): 23,000 shapes labelled with 18 ways people can use them.
-- [CreativityBench](https://arxiv.org/abs/2605.02910): 4,000 objects and 150,000 affordance notes used to test creative reuse. Models pick plausible objects but struggle with parts and mechanisms.
-- [MM-CreativityBench](https://arxiv.org/abs/2605.26396): The same test from images: which part of which object could do the job.
+- [CreativityBench](https://arxiv.org/abs/2605.02910): CreativityBench builds a knowledge base linking household objects, their parts, physical and state attributes, and the uses they afford, then generates about 14K tasks that require repurposing an object under constraints. Ten LLMs often pick a plausible object but fail to name the right part and mechanism.
+- [MM-CreativityBench](https://arxiv.org/abs/2605.26396): A benchmark of 333 interactive tasks in which a model must find which part of which object in a generated scene can serve an unusual purpose, inspecting entities and parts before answering. The authors show models locate the entity far more often than the correct part, and train Qwen3-VL with SFT and DPO (hard-negative trajectories) to double accuracy.
 
 ## Connect it
 
