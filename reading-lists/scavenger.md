@@ -56,7 +56,7 @@ Short vocabularies attached to parts carry over between objects. Existing ones d
 
 Adapters and add-on mechanisms are the best studied step.
 
-- [FabHacks](https://arxiv.org/abs/2401.15279): A small language and solver for building fixtures out of household objects through typed connectors.
+- [FabHacks](https://arxiv.org/abs/2401.15279): FabHacks is a design tool for home 'fixture hacks' built from repurposed household items. Its solver-aided DSL, FabHaL, describes each item by one of eight connector primitive types with compatibility rules, and a physics solver finds the resting configuration under gravity. A 10-person user study compares it with OnShape.
 - [AutoConnect](https://doi.org/10.1145/2816795.2818060): Automatically designs a printable connector between two objects.
 - [Reprise](https://doi.org/10.1145/2984511.2984512): Tool for designing printable adaptations on existing objects.
 - [Encore](https://doi.org/10.1145/2807442.2807498): Three ways to attach printed parts to an existing object: print over, affix, interlock.
@@ -74,7 +74,7 @@ Adapters and add-on mechanisms are the best studied step.
 Stock-constrained design assigns available parts first, then adjusts the geometry.
 
 - [ReLink](https://arxiv.org/abs/2506.19657): ReLink is a framework that generates planar linkages from a discrete inventory of reusable parts (LEGO Technic beams as a stand-in) and runs inverse design with black-box optimization to match a target coupler curve. It also adds a second objective, the CO2 footprint of any new parts, to expose accuracy versus carbon trade-offs.
-- [Form Follows Availability](https://doi.org/10.20898/j.iass.2019.202.033): Designs structures from a stock of existing elements.
+- [Form Follows Availability](https://doi.org/10.20898/j.iass.2019.202.033): The paper formulates mixed-integer linear programs that design truss structures from a fixed stock of reclaimed bars (assignment, topology and geometry optimisation) and, in a second formulation, design a shared kit of parts from which several different trusses are built. Case studies compare embodied energy and carbon against minimum-weight trusses of new steel.
 - [Truss Structures Through Reuse](https://doi.org/10.1016/j.istruc.2018.11.006): Assigns stock elements to a truss, then adjusts the geometry to fit them.
 - [Algorithmic Circular Design](https://doi.org/10.35789/fib.proc.0055.2021.cdsymp.p056): Compares algorithms that match a fixed stock of reused elements to a structure, with a timber case study.
 - [Found Objects in Construction](https://doi.org/10.1016/j.autcon.2026.106803): Review of 142 publications on assigning irregular found objects to a design. Names six groups of methods and four geometric types of object.
@@ -99,7 +99,7 @@ Documented robots and hacks show which reuse has already worked.
 - [IRL-CT/mobile_hoverboard_robot_base](https://github.com/IRL-CT/mobile_hoverboard_robot_base): Documentation of a low-cost mobile base on hoverboard motors from a Cornell lab: parts list, assembly and software.
 - [CharlestonRobotics/ChIMP](https://github.com/CharlestonRobotics/ChIMP): Self-balancing robot on hoverboard motors. Replaces LuSeKa/HoverBot, which is deprecated.
 - [ODrive hoverboard motor guide](https://docs.odriverobotics.com/v/0.5.5/hoverboard.html): Setup guide for driving standard 6.5 inch hoverboard hub motors, which it gives as 15 pole pairs.
-- [AI-Driven Product Repurposing](https://doi.org/10.1017/pds.2025.10207): Generates ways to break down and reuse a product, then compares them with real IKEA hacks.
+- [AI-Driven Product Repurposing](https://doi.org/10.1017/pds.2025.10207): The paper proposes using a multimodal model (GPT-4o) to list ways a product's components can be combined into precursor structures for new designs, following the Geneplore creativity model. It checks the list against structures extracted from 49 IKEA Hackers redesigns of the LACK side table, which cover most of the AI list but also show structures the AI missed.
 - [Learning from IKEA Hacking](https://doi.org/10.1145/1518701.1518768): Interviews with nine people who modify IKEA products and share them online.
 
 ## Estimate supply
