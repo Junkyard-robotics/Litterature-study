@@ -12,7 +12,8 @@ spec.loader.exec_module(build)
 
 def paper(**kw):
     row = dict(id="a", short="A", title="A paper", authors="Doe", year=2026, venue="arXiv",
-               url="https://arxiv.org/abs/1", topic="01", priority="core", read="full", summary="Text.")
+               url="https://arxiv.org/abs/1", topic="01", priority="core", read="full", summary="Text.",
+               result="r", limits="l", read_on="2026-12-15", version="arXiv v1")
     return {**row, **kw}
 
 
@@ -129,3 +130,14 @@ def test_i6_detects_unlisted_link():
     urls = {"https://arxiv.org/abs/1"}
     assert study_missing("[a](https://arxiv.org/abs/1)", urls) == []
     assert study_missing("[b](https://example.org/x)", urls) == ["https://example.org/x"]
+
+
+# A paper read in full needs result, limits, read_on and version
+def test_full_read_needs_four_fields():
+    assert run_check([paper()]) == []
+    errors = run_check([paper(limits=None, read_on=None, version="")])
+    assert sorted(e.split(" but ")[1].split()[0] for e in errors) == ["limits", "read_on", "version"]
+
+
+def test_abstract_read_needs_no_extra_fields():
+    assert run_check([paper(read="abstract")]) == []

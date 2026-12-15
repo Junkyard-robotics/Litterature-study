@@ -143,7 +143,7 @@ def short(title):
 def append(path, entry):
     text = path.read_text(encoding="utf-8")
     text += "" if text.endswith("\n") else "\n"
-    path.write_text(text + yaml.safe_dump([entry], sort_keys=False, allow_unicode=True, width=120), encoding="utf-8")
+    path.write_text(text + yaml.safe_dump([entry], sort_keys=False, allow_unicode=True, width=110), encoding="utf-8")
 
 
 def add(link, topic="", priority="context", read="notes", data_dir=ROOT / "data", fetch=fetch):
@@ -152,7 +152,7 @@ def add(link, topic="", priority="context", read="notes", data_dir=ROOT / "data"
     entries = load_entries(data_dir)
     keys = {canon(kind, ident)}
     if hit := find_existing(entries, keys):
-        return "Already listed:\n" + yaml.safe_dump(hit[1], sort_keys=False, allow_unicode=True, width=120), 1
+        return "Already listed:\n" + yaml.safe_dump(hit[1], sort_keys=False, allow_unicode=True, width=110), 1
     try:
         if kind == "github":
             rec = github_record(ident, fetch)
@@ -162,7 +162,7 @@ def add(link, topic="", priority="context", read="notes", data_dir=ROOT / "data"
         else:
             rec = arxiv_record(ident, fetch) if kind == "arxiv" else crossref_record(ident, fetch)
             if hit := find_existing(entries, keys | rec["linked"]):
-                return "Already listed (the record links both):\n" + yaml.safe_dump(hit[1], sort_keys=False, allow_unicode=True, width=120), 1
+                return "Already listed (the record links both):\n" + yaml.safe_dump(hit[1], sort_keys=False, allow_unicode=True, width=110), 1
             entry = {"id": slug(rec["title"]), "short": short(rec["title"]), "title": rec["title"], "authors": authors(rec["names"]),
                      "year": rec["year"], "venue": rec["venue"], "url": rec["url"], "topic": topic, "priority": priority,
                      "read": read, "summary": "", "code": None}
