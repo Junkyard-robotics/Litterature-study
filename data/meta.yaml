@@ -1,0 +1,194 @@
+checked: 15 December 2026
+topics:
+  papers:
+  - key: '01'
+    title: Robot design from intent
+    covers: Text, images or motion in; a robot design out
+  - key: '02'
+    title: Composition and co-design
+    covers: Combining components, graphs, grammars, system trade-offs
+  - key: '03'
+    title: Mechanism and linkage synthesis
+    covers: From a wanted motion to a mechanism and its dimensions
+  - key: '04'
+    title: Compliant mechanisms, grippers and transmissions
+    covers: Flexures, grippers, variable transmissions
+  - key: '05'
+    title: CAD generation and assemblies
+    covers: Parts, interfaces, joints and assembly order
+  - key: '06'
+    title: Simulation in the loop
+    covers: Agents that design, simulate and revise
+  - key: '07'
+    title: Agent benchmarks and skills
+    covers: How good agents are at engineering, and what tools add
+  - key: 08
+    title: Design knowledge and rationale
+    covers: Functions, ontologies, why a choice was made
+  - key: 09
+    title: Animal capture and rigging
+    covers: Photo or video to a posable 3D body
+  - key: '10'
+    title: Animal motion and locomotion
+    covers: Motion data, imitation, coupled joints
+  - key: '11'
+    title: Reusing everyday objects
+    covers: Repurposing, adapters, design from existing stock
+  - key: '12'
+    title: Identifying objects and their specs
+    covers: Affordances, product data, mass and material
+  - key: '13'
+    title: Actuators, materials and meshing
+    covers: Printed-part strength, gearboxes, leg actuators, meshers
+  - key: '14'
+    title: Adoption and cost
+    covers: Use of AI in coding, and the cost of physical iteration
+  repos:
+  - key: '01'
+    title: Robot design from intent
+    covers: Code that turns text, images or video into robots or articulated models.
+  - key: '02'
+    title: CAD kernels and parts libraries
+    covers: Python CAD, standard parts and geometry tools.
+  - key: '03'
+    title: Agent tools for CAD and engineering
+    covers: MCP servers, skills and benchmarks for coding agents.
+  - key: '04'
+    title: Mechanisms gears and optimisation
+    covers: Linkages, gear trains, compliant shapes and optimisers.
+  - key: '05'
+    title: Simulation kinematics and strength
+    covers: Physics engines, inverse kinematics and finite elements.
+  - key: '06'
+    title: Animal capture rigging and motion
+    covers: Pose, reconstruction, rigs and datasets.
+  - key: '07'
+    title: Open robots and actuators
+    covers: Built hardware to learn from and decompose.
+  - key: 08
+    title: Assembly and CAD learning
+    covers: Datasets and models for how parts fit together.
+  - key: 09
+    title: Everyday objects and product data
+    covers: Data and code for recognising objects and reading their specifications.
+  resources:
+  - key: '03'
+    title: Datasets
+    covers: Data hosted outside GitHub.
+  - key: '04'
+    title: Parts and product data
+    covers: Queryable sources of real components.
+  - key: '05'
+    title: Standards and vocabularies
+    covers: Read these before fixing a schema.
+  - key: '06'
+    title: Solvers and documentation
+    covers: Engineering tools with their own sites.
+  - key: 08
+    title: Articles
+    covers: Other reading.
+first:
+- - relink
+  - Designs linkages from available parts, with open code.
+- - funcadbench
+  - Tests whether agents can design mechanisms that work, across 46 families.
+- - link
+  - Finds a linkage by motion, then refines it.
+- - language-to-co-design-l2d
+  - Goes from a prompt to optimised, printed robot parts.
+- - assemcad
+  - Describes interfaces and relations before geometry.
+- - synergy-based-quadruped
+  - Couples joints from animal data and walks with four motors.
+- - ecoeda
+  - Suggests reused components while the designer works.
+- - swe-skills-bench
+  - Shows that agent skills often add little, so each one needs measuring.
+open:
+- Links to sites other than GitHub, arXiv and DOI records were not all reopened.
+- Repository licences were read from licence files or READMEs. Licences of model weights and training data were
+  not checked.
+reading_lists:
+- slug: scavenger
+  title: Reusing everyday objects as robot parts
+  intro: The same sources, ordered by the steps of turning an object into a robot part.
+  stages:
+  - - Identify the object
+    - A photo finds the product. Matching it to an exact CAD model is still weak.
+    - - sufleca
+      - roca
+      - snt-arg/SUFLECA
+  - - Read its specifications
+    - Product pages carry structured data. Language models can extract the rest, but values need a cross-check.
+    - - wdc-pave
+      - extractgpt
+      - beyond-exact-match
+      - amazon-berkeley-objects
+      - schema.org Product
+      - Google product data rules
+      - IKEA-Manual
+      - ikea-manuals-at-work
+  - - Rebuild its geometry
+    - Image-to-CAD models are immature. Parametric part libraries are dependable for standard parts.
+    - - cad-coder
+      - cadcrafter
+      - gumyr/bd_warehouse
+      - boltsparts/boltsparts
+      - cadbuildr/stdlib
+      - FreeCAD/FreeCAD-library
+  - - Check mass and material
+    - Mass follows from volume and density, so a published weight can be checked against the CAD.
+    - - image2mass
+      - visual-mass-estimation
+      - physobjects-pg-vlm
+  - - Find parts and roles
+    - Short vocabularies attached to parts carry over between objects. Existing ones describe human use.
+    - - gapartnet
+      - partafford
+      - 3d-affordancenet
+      - creativitybench
+      - mm-creativitybench
+  - - Connect it
+    - Adapters and add-on mechanisms are the best studied step.
+    - - fabhacks
+      - autoconnect
+      - reprise
+      - encore
+      - robiot
+      - mobiot
+      - roman
+      - romeo
+      - retrofab
+      - medley
+      - iRobotEducation/create3_docs
+      - iRobotSTEM/CreateDocs
+  - - Search from the need
+    - Stock-constrained design assigns available parts first, then adjusts the geometry.
+    - - relink
+      - form-follows-availability
+      - truss-structures-through-reuse
+      - algorithmic-circular-design
+      - found-objects-in-construction
+      - novel-product-uses
+      - EPFL Structural Xploration Lab, optimum reuse
+  - - Suggest while designing
+    - Suggestions work best at the moment a part is chosen.
+    - - ecoeda
+      - mix-match
+      - shapefindar
+  - - Learn from builds
+    - Documented robots and hacks show which reuse has already worked.
+    - - Vector-Wangel/XLeRobot
+      - sigrobotics-uiuc/LeKiwi
+      - romr
+      - IRL-CT/mobile_hoverboard_robot_base
+      - CharlestonRobotics/ChIMP
+      - ODrive hoverboard motor guide
+      - ai-driven-product-repurposing
+      - learning-from-ikea-hacking
+  - - Estimate supply
+    - Repair records hint at what breaks and gets thrown away.
+    - - openrepair/data
+      - iFixit API
+      - EU Digital Product Passport
+      - EEB briefing on Digital Product Passports

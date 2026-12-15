@@ -1,0 +1,137 @@
+- topic: '03'
+  priority: core
+  name: LINKS on Hugging Face
+  url: https://huggingface.co/datasets/ahn1376/LINKS-10M
+  summary: 10 million planar linkages with their curves.
+- topic: '03'
+  priority: core
+  name: BYU parallel-guiding scaling data
+  url: https://scholarsarchive.byu.edu/data/74/
+  summary: Force, displacement and strain of compliant parallel guides at several sizes. CC BY 4.0.
+- topic: '03'
+  priority: core
+  name: BYU flat spring data
+  url: https://scholarsarchive.byu.edu/data/107/
+  summary: Force and displacement files for five flat spring types. CC BY 4.0.
+- topic: '03'
+  priority: core
+  name: 3DDogs dataset
+  url: https://cvssp.org/data/3DDogs/
+  summary: Dogs on a walkway with optical motion capture. Non-commercial.
+- topic: '03'
+  priority: core
+  name: MV-SyDog
+  url: https://cvssp.org/data/MVSyDog/
+  summary: 1,000 synthetic dog clips from several cameras with 3D pose. Non-commercial.
+- topic: '03'
+  priority: core
+  name: IKEA-Manual
+  url: https://cs.stanford.edu/~rcwang/projects/ikea_manual
+  summary: 102 IKEA objects with parts and assembly plans.
+- topic: '03'
+  priority: useful
+  name: iFixit API
+  url: https://www.ifixit.com/api
+  summary: Teardowns and device pages as data.
+- topic: '03'
+  priority: useful
+  name: EngDesign tasks
+  url: https://huggingface.co/datasets/opt1zer/EngDesign
+  summary: Engineering design tasks with simulation grading.
+- topic: '04'
+  priority: core
+  name: actuatorlist
+  url: https://actuatorlist.com/
+  summary: Open catalogue of robot actuators by torque, weight and price, showing which motors sit in real robots.
+    Has a public MCP server.
+- topic: '04'
+  priority: core
+  name: partsgraph
+  url: https://catalog.agentage.io/mcp/ai-partsgraph-catalog
+  summary: 'MCP server for buyable parts: sourced specs, compatibility checks and priced parts lists. The page calls
+    it a demo catalogue; no licence stated.'
+- topic: '04'
+  priority: useful
+  name: schema.org Product
+  url: https://schema.org/Product
+  summary: Standard fields for weight, size and material on product pages.
+- topic: '04'
+  priority: useful
+  name: Open-Source Leg hardware
+  url: https://opensourceleg.org/hardware/
+  summary: Documented robotic prosthetic leg.
+- topic: '05'
+  priority: core
+  name: NASA-STD-5017B
+  url: https://ntrs.nasa.gov/citations/20220014671
+  summary: NASA requirements for designing and verifying mechanisms.
+- topic: '05'
+  priority: core
+  name: ISO 22166-1 and 22166-201
+  url: null
+  summary: Modularity and information model for service-robot modules. Paid standards.
+- topic: '05'
+  priority: useful
+  name: RobMoSys
+  url: https://robmosys.eu/
+  summary: European project on composing robots from models.
+- topic: '05'
+  priority: useful
+  name: EU Digital Product Passport
+  url: https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en
+  summary: Coming rules for product data, furniture later.
+- topic: '05'
+  priority: useful
+  name: IFToMM terminology
+  url: null
+  summary: Multilingual dictionary of mechanism terms.
+- topic: '06'
+  priority: core
+  name: Gmsh manual and downloads
+  url: https://gmsh.info/
+  summary: Finite-element mesh generator. GPL.
+- topic: '06'
+  priority: useful
+  name: CalculiX
+  url: https://www.calculix.de/
+  summary: Open structural finite-element solver.
+- topic: '06'
+  priority: useful
+  name: Code_Aster
+  url: https://code-aster.org/
+  summary: Industrial finite-element solver from EDF.
+- topic: '06'
+  priority: useful
+  name: FEniCSx
+  url: https://fenicsproject.org/
+  summary: Documentation of an open finite-element platform.
+- topic: '06'
+  priority: useful
+  name: build123d documentation
+  url: https://build123d.readthedocs.io/
+  summary: Documentation of the chosen CAD library.
+- topic: 08
+  priority: useful
+  name: Improvised robotic design with found objects
+  url: https://spectrum.ieee.org/automaton/robotics/robotics-hardware/robots-tree-branches-deep-learning-walk
+  summary: IEEE Spectrum article on robots made of servos and tree branches that learn to walk.
+- topic: '04'
+  priority: useful
+  name: ODrive hoverboard motor guide
+  url: https://docs.odriverobotics.com/v/0.5.5/hoverboard.html
+  summary: Setup guide for driving standard 6.5 inch hoverboard hub motors, which it gives as 15 pole pairs.
+- topic: '04'
+  priority: context
+  name: Google product data rules
+  url: https://support.google.com/merchants/answer/6386198
+  summary: Google Merchant Center rules for the structured data that shops publish on product pages.
+- topic: '05'
+  priority: context
+  name: EEB briefing on Digital Product Passports
+  url: https://eeb.org/wp-content/uploads/2026/03/Joint-paper-Everything-you-need-to-know-about-DPPs-March-2026.pdf
+  summary: March 2026 briefing by environmental groups on what the passports will contain and when.
+- topic: 08
+  priority: useful
+  name: EPFL Structural Xploration Lab, optimum reuse
+  url: https://www.epfl.ch/labs/sxl/research/optimum-reuse
+  summary: Research page on designing structures from a fixed stock of reused elements.

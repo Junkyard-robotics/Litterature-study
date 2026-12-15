@@ -1,0 +1,699 @@
+- repo: g-ch/anything2robot
+  url: https://github.com/g-ch/anything2robot
+  topic: '01'
+  priority: core
+  licence: Non-commercial research
+  last_commit: '2026-04-12'
+  summary: 'Code of the npj Robotics paper: image or text to printable limbed robot.'
+- repo: generalroboticslab/Text2Robot
+  url: https://github.com/generalroboticslab/Text2Robot
+  topic: '01'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-03-12'
+  summary: 'Code of Text2Robot: text to printed walking quadruped.'
+- repo: allanzhao/RoboGrammar
+  url: https://github.com/allanzhao/RoboGrammar
+  topic: '01'
+  priority: core
+  licence: MIT
+  last_commit: '2022-09-18'
+  summary: Graph grammar and search for robot assemblies.
+- repo: drfenixion/freecad.robotcad
+  url: https://github.com/drfenixion/freecad.robotcad
+  topic: '01'
+  priority: core
+  licence: LGPL-2.1
+  last_commit: '2026-12-06'
+  summary: FreeCAD workbench that builds robot models (URDF, ROS 2, Gazebo), with an MCP server and an agent that
+    designs mechanics and electronics.
+- repo: SungHyunC/video2urdf
+  url: https://github.com/SungHyunC/video2urdf
+  topic: '01'
+  priority: useful
+  licence: MIT
+  last_commit: '2026-11-09'
+  summary: Short video of a real articulated object in, measured URDF and MJCF out.
+- repo: vlongle/articulate-anything
+  url: https://github.com/vlongle/articulate-anything
+  topic: '01'
+  priority: useful
+  licence: MIT (stated in README)
+  last_commit: '2025-07-08'
+  summary: Vision-language system that adds joints to 3D objects.
+- repo: EvolutionGym/evogym
+  url: https://github.com/EvolutionGym/evogym
+  topic: '01'
+  priority: context
+  licence: MIT
+  last_commit: '2025-06-05'
+  summary: Simulator and benchmark for evolving soft robots.
+- repo: gumyr/build123d
+  url: https://github.com/gumyr/build123d
+  topic: '02'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-12-14'
+  summary: Python CAD library on the OpenCascade kernel.
+- repo: gumyr/bd_warehouse
+  url: https://github.com/gumyr/bd_warehouse
+  topic: '02'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-12-13'
+  summary: Parametric fasteners, bearings, gears, threads and pipes for build123d.
+- repo: CadQuery/cadquery
+  url: https://github.com/CadQuery/cadquery
+  topic: '02'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-12-08'
+  summary: Python CAD scripting library on the same kernel.
+- repo: meadiode/cq_gears
+  url: https://github.com/meadiode/cq_gears
+  topic: '02'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2024-12-27'
+  summary: Involute gear generator for CadQuery.
+- repo: cadbuildr/stdlib
+  url: https://github.com/cadbuildr/stdlib
+  topic: '02'
+  priority: core
+  licence: MIT
+  last_commit: '2026-12-10'
+  summary: 'Parametric standard parts with named anchors and typed interfaces: screws, bearings, rails, gears, motors,
+    extrusions.'
+- repo: partcad/partcad
+  url: https://github.com/partcad/partcad
+  topic: '02'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-12-15'
+  summary: 'Package manager for manufacturable things: parts, assemblies, materials, tests and bills of materials
+    as text.'
+- repo: boltsparts/boltsparts
+  url: https://github.com/boltsparts/boltsparts
+  topic: '02'
+  priority: useful
+  licence: GPL-3.0 (check per part)
+  last_commit: '2022-11-17'
+  summary: Open library of standard parts for several CAD programs.
+- repo: FreeCAD/FreeCAD
+  url: https://github.com/FreeCAD/FreeCAD
+  topic: '02'
+  priority: useful
+  licence: LGPL-2.1
+  last_commit: '2026-12-14'
+  summary: Open parametric CAD application with Python scripting.
+- repo: FreeCAD/FreeCAD-library
+  url: https://github.com/FreeCAD/FreeCAD-library
+  topic: '02'
+  priority: useful
+  licence: CC BY 3.0 (parts)
+  last_commit: '2026-11-21'
+  summary: Community library of parts for FreeCAD.
+- repo: bernhard-42/vscode-ocp-cad-viewer
+  url: https://github.com/bernhard-42/vscode-ocp-cad-viewer
+  topic: '02'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2026-12-01'
+  summary: CAD viewer for build123d and CadQuery inside VS Code.
+- repo: elalish/manifold
+  url: https://github.com/elalish/manifold
+  topic: '02'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2026-12-15'
+  summary: Fast and reliable mesh booleans.
+- repo: mikedh/trimesh
+  url: https://github.com/mikedh/trimesh
+  topic: '02'
+  priority: useful
+  licence: MIT
+  last_commit: '2026-12-12'
+  summary: Python library for loading and analysing meshes.
+- repo: BaratiLab/mechanical-engineering-skills
+  url: https://github.com/BaratiLab/mechanical-engineering-skills
+  topic: '03'
+  priority: core
+  licence: MIT
+  last_commit: '2026-11-03'
+  summary: 33 agent skills for mechanical engineering, each with tested scripts and a check.
+- repo: earthtojake/text-to-cad
+  url: https://github.com/earthtojake/text-to-cad
+  topic: '03'
+  priority: core
+  licence: MIT
+  last_commit: '2026-12-15'
+  summary: Plugin that lets coding agents build STEP, STL and 3MF parts locally, with a live viewer. Earlier versions
+    also bundled URDF skills.
+- repo: pzfreo/build123d-mcp
+  url: https://github.com/pzfreo/build123d-mcp
+  topic: '03'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-12-11'
+  summary: MCP server that gives an agent a live build123d session with renders. Its authors report a CADGenBench
+    score rising from 0.360 to 0.457.
+- repo: spkane/freecad-robust-mcp-and-more
+  url: https://github.com/spkane/freecad-robust-mcp-and-more
+  topic: '03'
+  priority: useful
+  licence: Apache-2.0 (code)
+  last_commit: '2026-11-25'
+  summary: MCP server and macros to drive FreeCAD.
+- repo: YUI-TIEN/img2cad
+  url: https://github.com/YUI-TIEN/img2cad
+  topic: '03'
+  priority: useful
+  licence: MIT
+  last_commit: '2026-10-16'
+  summary: Agent workflow from image or drawing to editable CAD, with dimension checks.
+- repo: HKUDS/CLI-Anything
+  url: https://github.com/HKUDS/CLI-Anything
+  topic: '03'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2026-09-22'
+  summary: Generates command-line tools so agents can drive existing software, including CAD.
+- repo: elvarofficial/teardown
+  url: https://github.com/elvarofficial/teardown
+  topic: '03'
+  priority: core
+  licence: MIT
+  last_commit: '2026-10-31'
+  summary: Agent skill that turns a machine into one offline 3D page you can take apart.
+- repo: whaleyxbt/claude-motion
+  url: https://github.com/whaleyxbt/claude-motion
+  topic: '03'
+  priority: useful
+  licence: MIT
+  last_commit: '2026-11-08'
+  summary: Motion-design toolkit for coding agents, with frame-by-frame capture and self-review.
+- repo: morluto/rea
+  url: https://github.com/morluto/rea
+  topic: '03'
+  priority: context
+  licence: MIT
+  last_commit: '2026-12-14'
+  summary: Reverse-engineering server for compiled programs.
+- repo: dong7313/muse-benchmark
+  url: https://github.com/dong7313/muse-benchmark
+  topic: '03'
+  priority: useful
+  licence: None found
+  last_commit: '2026-06-03'
+  summary: Data and code of the MUSE assembly benchmark.
+- repo: ControllableModel/SWE-Skills-Bench
+  url: https://github.com/ControllableModel/SWE-Skills-Bench
+  topic: '03'
+  priority: useful
+  licence: MIT
+  last_commit: '2026-10-16'
+  summary: Code to measure what an agent skill adds.
+- repo: anniedoris/design_qa
+  url: https://github.com/anniedoris/design_qa
+  topic: '03'
+  priority: useful
+  licence: None found
+  last_commit: '2025-08-10'
+  summary: DesignQA benchmark on engineering rules.
+- repo: atopile/atopile
+  url: https://github.com/atopile/atopile
+  topic: '03'
+  priority: context
+  licence: MIT
+  last_commit: '2026-03-11'
+  summary: Electronics design as code.
+- repo: ahnobari/LINKS
+  url: https://github.com/ahnobari/LINKS
+  topic: '04'
+  priority: core
+  licence: None found
+  last_commit: '2026-07-27'
+  summary: Generator and simulator for the LINKS linkage dataset; a 10 million sample is on Hugging Face.
+- repo: ahnobari/LInK
+  url: https://github.com/ahnobari/LInK
+  topic: '04'
+  priority: core
+  licence: CC BY-NC-SA 4.0
+  last_commit: '2024-10-14'
+  summary: Code and checkpoints to find a linkage for a drawn curve.
+- repo: ETHZ-EDAC/ReLink
+  url: https://github.com/ETHZ-EDAC/ReLink
+  topic: '04'
+  priority: core
+  licence: MIT-style (ETH Zurich)
+  last_commit: '2026-08-07'
+  summary: Designs linkages from a stock of standard parts.
+- repo: EelcoHoogendoorn/pygeartrain
+  url: https://github.com/EelcoHoogendoorn/pygeartrain
+  topic: '04'
+  priority: core
+  licence: MIT
+  last_commit: '2025-01-04'
+  summary: Gear-train ratios, optimisation, plots and CAD export in Python.
+- repo: ninja7v/TopOptComec
+  url: https://github.com/ninja7v/TopOptComec
+  topic: '04'
+  priority: core
+  licence: MIT
+  last_commit: '2026-12-04'
+  summary: Interactive topology optimisation for compliant mechanisms in 2D and 3D.
+- repo: UW-ERSL/AuTO
+  url: https://github.com/UW-ERSL/AuTO
+  topic: '04'
+  priority: useful
+  licence: GPL-3.0
+  last_commit: '2023-07-19'
+  summary: Short educational topology-optimisation code with automatic derivatives, including compliant mechanisms.
+- repo: OpenMDAO/OpenMDAO
+  url: https://github.com/OpenMDAO/OpenMDAO
+  topic: '04'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2026-12-14'
+  summary: Framework for multidisciplinary design optimisation.
+- repo: anyoptimization/pymoo
+  url: https://github.com/anyoptimization/pymoo
+  topic: '04'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2026-12-13'
+  summary: Multi-objective optimisation algorithms in Python.
+- repo: google-deepmind/mujoco
+  url: https://github.com/google-deepmind/mujoco
+  topic: '05'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-12-15'
+  summary: Physics engine for articulated bodies and contact.
+- repo: stack-of-tasks/pinocchio
+  url: https://github.com/stack-of-tasks/pinocchio
+  topic: '05'
+  priority: core
+  licence: BSD-2-Clause
+  last_commit: '2026-12-15'
+  summary: Fast rigid-body kinematics and dynamics.
+- repo: kevinzakka/mink
+  url: https://github.com/kevinzakka/mink
+  topic: '05'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-11-18'
+  summary: Inverse kinematics on MuJoCo.
+- repo: newton-physics/newton
+  url: https://github.com/newton-physics/newton
+  topic: '05'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-12-14'
+  summary: GPU physics engine grouping several solvers, one made for mechanisms with closed loops.
+- repo: fenics/dolfinx
+  url: https://github.com/fenics/dolfinx
+  topic: '05'
+  priority: core
+  licence: LGPL-3.0
+  last_commit: '2026-12-15'
+  summary: Finite-element solver behind FEniCSx.
+- repo: kinnala/scikit-fem
+  url: https://github.com/kinnala/scikit-fem
+  topic: '05'
+  priority: useful
+  licence: BSD-3-Clause
+  last_commit: '2026-12-08'
+  summary: Light finite-element library in pure Python.
+- repo: wildmeshing/fTetWild
+  url: https://github.com/wildmeshing/fTetWild
+  topic: '05'
+  priority: useful
+  licence: MPL-2.0
+  last_commit: '2026-09-23'
+  summary: Tetrahedral meshing that tolerates bad input.
+- repo: RobotLocomotion/drake
+  url: https://github.com/RobotLocomotion/drake
+  topic: '05'
+  priority: useful
+  licence: BSD-3-Clause
+  last_commit: '2026-12-14'
+  summary: Modelling, simulation and optimisation for robots.
+- repo: stephane-caron/pink
+  url: https://github.com/stephane-caron/pink
+  topic: '05'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2026-09-13'
+  summary: Inverse kinematics on Pinocchio.
+- repo: google-deepmind/mujoco_menagerie
+  url: https://github.com/google-deepmind/mujoco_menagerie
+  topic: '05'
+  priority: useful
+  licence: Per robot
+  last_commit: '2026-12-13'
+  summary: Checked MuJoCo models of real robots.
+- repo: robot-descriptions/robot_descriptions.py
+  url: https://github.com/robot-descriptions/robot_descriptions.py
+  topic: '05'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2026-11-27'
+  summary: Loads many open robot descriptions with one line of Python.
+- repo: google-deepmind/mujoco_mpc
+  url: https://github.com/google-deepmind/mujoco_mpc
+  topic: '05'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2025-05-27'
+  summary: Real-time predictive control on MuJoCo.
+- repo: google-deepmind/mujoco_playground
+  url: https://github.com/google-deepmind/mujoco_playground
+  topic: '05'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2026-12-14'
+  summary: Robot learning environments on MuJoCo.
+- repo: isaac-sim/IsaacLab
+  url: https://github.com/isaac-sim/IsaacLab
+  topic: '05'
+  priority: useful
+  licence: BSD-3-Clause
+  last_commit: '2026-12-15'
+  summary: Robot learning framework on NVIDIA Isaac Sim.
+- repo: Genesis-Embodied-AI/genesis-world
+  url: https://github.com/Genesis-Embodied-AI/genesis-world
+  topic: '05'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2026-12-15'
+  summary: Multi-physics simulator for robots.
+- repo: haosulab/SAPIEN
+  url: https://github.com/haosulab/SAPIEN
+  topic: '05'
+  priority: context
+  licence: Apache-2.0
+  last_commit: '2026-10-08'
+  summary: Simulator tied to the PartNet-Mobility articulated objects.
+- repo: phongdaot/MocapAnything
+  url: https://github.com/phongdaot/MocapAnything
+  topic: '06'
+  priority: core
+  licence: MIT
+  last_commit: '2026-09-04'
+  summary: Video to joint rotations on any skeleton.
+- repo: DeepLabCut/DeepLabCut
+  url: https://github.com/DeepLabCut/DeepLabCut
+  topic: '06'
+  priority: core
+  licence: LGPL-3.0
+  last_commit: '2026-11-18'
+  summary: Markerless animal pose toolkit, home of the SuperAnimal models.
+- repo: 3DAnimals/3DAnimals
+  url: https://github.com/3DAnimals/3DAnimals
+  topic: '06'
+  priority: core
+  licence: MIT
+  last_commit: '2025-10-12'
+  summary: 'MagicPony and 3D-Fauna in one codebase: animal mesh from a photo.'
+- repo: VAST-AI-Research/UniRig
+  url: https://github.com/VAST-AI-Research/UniRig
+  topic: '06'
+  priority: core
+  licence: MIT
+  last_commit: '2026-06-04'
+  summary: Automatic skeleton and skinning for 3D models.
+- repo: lambdaloop/aniposelib
+  url: https://github.com/lambdaloop/aniposelib
+  topic: '06'
+  priority: useful
+  licence: BSD-2-Clause
+  last_commit: '2026-11-05'
+  summary: Camera calibration and triangulation.
+- repo: lambdaloop/anipose
+  url: https://github.com/lambdaloop/anipose
+  topic: '06'
+  priority: useful
+  licence: BSD-2-Clause
+  last_commit: '2026-06-02'
+  summary: Full multi-camera animal pose workflow.
+- repo: SeedeXR/mesh2motion-app
+  url: https://github.com/SeedeXR/mesh2motion-app
+  topic: '06'
+  priority: useful
+  licence: MIT code, CC0 models
+  last_commit: '2026-10-05'
+  summary: Browser app to rig and animate creatures.
+- repo: lab4d-org/lab4d
+  url: https://github.com/lab4d-org/lab4d
+  topic: '06'
+  priority: useful
+  licence: MIT
+  last_commit: '2025-02-02'
+  summary: 4D reconstruction from casual video; successor to BANMo.
+- repo: zhongshsh/4D-Animal
+  url: https://github.com/zhongshsh/4D-Animal
+  topic: '06'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2025-11-17'
+  summary: Animatable dogs from video without keypoints.
+- repo: microsoft/TRELLIS
+  url: https://github.com/microsoft/TRELLIS
+  topic: '06'
+  priority: useful
+  licence: MIT (some submodules differ)
+  last_commit: '2026-10-27'
+  summary: Image or text to textured 3D model.
+- repo: briannlongzhao/Animal-in-Motion
+  url: https://github.com/briannlongzhao/Animal-in-Motion
+  topic: '06'
+  priority: useful
+  licence: Apache-2.0 (code)
+  last_commit: '2025-12-04'
+  summary: Pipeline and benchmark for quadruped video.
+- repo: johnzhang3/SLoMo
+  url: https://github.com/johnzhang3/SLoMo
+  topic: '06'
+  priority: useful
+  licence: MIT
+  last_commit: '2024-07-17'
+  summary: Video to quadruped motion imitation.
+- repo: erwincoumans/motion_imitation
+  url: https://github.com/erwincoumans/motion_imitation
+  topic: '06'
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2021-08-26'
+  summary: Code for learning locomotion by imitating animals.
+- repo: facebookresearch/banmo
+  url: https://github.com/facebookresearch/banmo
+  topic: '06'
+  priority: context
+  licence: Non-commercial
+  last_commit: '2024-01-18'
+  summary: Animatable models from many videos.
+- repo: Celiali/PFERD
+  url: https://github.com/Celiali/PFERD
+  topic: '06'
+  priority: useful
+  licence: CC BY-NC (README and licence file differ)
+  last_commit: '2024-05-31'
+  summary: Horse motion-capture dataset tools.
+- repo: CAMERA-Bath/RGBD-Dog
+  url: https://github.com/CAMERA-Bath/RGBD-Dog
+  topic: '06'
+  priority: useful
+  licence: Academic use on request
+  last_commit: '2021-04-14'
+  summary: Dog motion-capture dataset and code.
+- repo: African-Robotics-Unit/AcinoSet
+  url: https://github.com/African-Robotics-Unit/AcinoSet
+  topic: '06'
+  priority: useful
+  licence: None found
+  last_commit: '2022-06-23'
+  summary: Cheetah dataset and 3D pose code.
+- repo: TheRobotStudio/SO-ARM100
+  url: https://github.com/TheRobotStudio/SO-ARM100
+  topic: '07'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-11-20'
+  summary: SO-100 and SO-101 low-cost printed robot arms.
+- repo: huggingface/lerobot
+  url: https://github.com/huggingface/lerobot
+  topic: '07'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-12-14'
+  summary: Robot learning tools, datasets and hardware drivers.
+- repo: Vector-Wangel/XLeRobot
+  url: https://github.com/Vector-Wangel/XLeRobot
+  topic: '07'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-12-08'
+  summary: Two-arm home robot on an IKEA cart, from 660 USD.
+- repo: sigrobotics-uiuc/LeKiwi
+  url: https://github.com/sigrobotics-uiuc/LeKiwi
+  topic: '07'
+  priority: core
+  licence: Apache-2.0
+  last_commit: '2026-08-05'
+  summary: Low-cost mobile base with a standard hole grid.
+- repo: open-dynamic-robot-initiative/open_robot_actuator_hardware
+  url: https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware
+  topic: '07'
+  priority: core
+  licence: BSD-3-Clause
+  last_commit: '2022-09-06'
+  summary: Open actuator modules and legged robots.
+- repo: HybridRobotics/Berkeley-Humanoid-Lite
+  url: https://github.com/HybridRobotics/Berkeley-Humanoid-Lite
+  topic: '07'
+  priority: useful
+  licence: MIT code, CC BY-SA 4.0 assets
+  last_commit: '2026-03-10'
+  summary: Open humanoid with printed gearboxes.
+- repo: neurobionics/opensourceleg
+  url: https://github.com/neurobionics/opensourceleg
+  topic: '07'
+  priority: useful
+  licence: LGPL-2.1
+  last_commit: '2026-09-16'
+  summary: Software kit for the Open-Source Leg's actuators and sensors.
+- repo: bbokser/sprydrive
+  url: https://github.com/bbokser/sprydrive
+  topic: '07'
+  priority: useful
+  licence: MIT
+  last_commit: '2021-04-21'
+  summary: Low-cost actuator with a metal gearbox and printed housing.
+- repo: DarrenLevine/TipTapMotor
+  url: https://github.com/DarrenLevine/TipTapMotor
+  topic: '07'
+  priority: useful
+  licence: MIT
+  last_commit: '2020-02-15'
+  summary: Small printed actuator with an 8:1 planetary gearbox.
+- repo: unitreerobotics/Qmini
+  url: https://github.com/unitreerobotics/Qmini
+  topic: '07'
+  priority: useful
+  licence: CC BY-NC-SA 4.0
+  last_commit: '2025-09-17'
+  summary: Fully printable biped from Unitree.
+- repo: CharlestonRobotics/ChIMP
+  url: https://github.com/CharlestonRobotics/ChIMP
+  topic: '07'
+  priority: useful
+  licence: MIT
+  last_commit: '2022-04-21'
+  summary: Self-balancing robot on hoverboard motors. Replaces LuSeKa/HoverBot, which is deprecated.
+- repo: robot-descriptions/awesome-robot-descriptions
+  url: https://github.com/robot-descriptions/awesome-robot-descriptions
+  topic: '07'
+  priority: useful
+  licence: CC0
+  last_commit: '2026-10-11'
+  summary: List of open robot description files.
+- repo: AutodeskAILab/Fusion360GalleryDataset
+  url: https://github.com/AutodeskAILab/Fusion360GalleryDataset
+  topic: 08
+  priority: core
+  licence: Non-commercial research
+  last_commit: '2022-04-23'
+  summary: CAD sequences, assemblies and joints made by Fusion 360 users.
+- repo: AutodeskAILab/JoinABLe
+  url: https://github.com/AutodeskAILab/JoinABLe
+  topic: 08
+  priority: core
+  licence: MIT (code)
+  last_commit: '2022-04-22'
+  summary: Joint prediction between CAD parts.
+- repo: yunshengtian/ASAP
+  url: https://github.com/yunshengtian/ASAP
+  topic: 08
+  priority: useful
+  licence: MIT
+  last_commit: '2025-02-13'
+  summary: Assembly sequence planning under gravity.
+- repo: yunshengtian/Assemble-Them-All
+  url: https://github.com/yunshengtian/Assemble-Them-All
+  topic: 08
+  priority: useful
+  licence: MIT
+  last_commit: '2024-03-18'
+  summary: Assembly by simulated disassembly, with dataset.
+- repo: anniedoris/CAD-Coder
+  url: https://github.com/anniedoris/CAD-Coder
+  topic: 08
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2025-07-17'
+  summary: Image to CadQuery model.
+- repo: filaPro/cad-recode
+  url: https://github.com/filaPro/cad-recode
+  topic: 08
+  priority: useful
+  licence: CC BY-NC 4.0
+  last_commit: '2025-11-16'
+  summary: Point cloud to CAD code.
+- repo: CreativityBench/CreativityBench
+  url: https://github.com/CreativityBench/CreativityBench
+  topic: 09
+  priority: core
+  licence: None found
+  last_commit: '2026-05-05'
+  summary: Object, part and affordance knowledge base with tasks.
+- repo: CreativityBench/MM-CreativityBench
+  url: https://github.com/CreativityBench/MM-CreativityBench
+  topic: 09
+  priority: useful
+  licence: None found
+  last_commit: '2026-05-26'
+  summary: Image version of the same benchmark.
+- repo: openrepair/data
+  url: https://github.com/openrepair/data
+  topic: 09
+  priority: useful
+  licence: CC BY-SA 4.0
+  last_commit: '2026-10-21'
+  summary: 'Community repair records: 619,873 in the October 2026 update.'
+- repo: snt-arg/SUFLECA
+  url: https://github.com/snt-arg/SUFLECA
+  topic: 09
+  priority: useful
+  licence: Apache-2.0
+  last_commit: '2026-09-29'
+  summary: Aligns CAD models to objects in photos.
+- repo: PKU-EPIC/GAPartNet
+  url: https://github.com/PKU-EPIC/GAPartNet
+  topic: 09
+  priority: useful
+  licence: CC BY-NC 4.0
+  last_commit: '2024-10-28'
+  summary: Part labels on articulated household objects.
+- repo: IRL-CT/mobile_hoverboard_robot_base
+  url: https://github.com/IRL-CT/mobile_hoverboard_robot_base
+  topic: '07'
+  priority: useful
+  licence: MIT
+  last_commit: '2026-09-22'
+  summary: 'Documentation of a low-cost mobile base on hoverboard motors from a Cornell lab: parts list, assembly
+    and software.'
+- repo: iRobotEducation/create3_docs
+  url: https://github.com/iRobotEducation/create3_docs
+  topic: '07'
+  priority: useful
+  licence: BSD-style (iRobot)
+  last_commit: '2026-09-25'
+  summary: Documentation of the Create 3 robot, whose faceplate and cargo bay carry a regular grid of mounting holes.
+- repo: iRobotSTEM/CreateDocs
+  url: https://github.com/iRobotSTEM/CreateDocs
+  topic: '07'
+  priority: context
+  licence: All rights reserved
+  last_commit: '2024-05-02'
+  summary: Documentation of the Create 2 robot, whose faceplate marks safe places to drill.
