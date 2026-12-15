@@ -20,7 +20,7 @@ Product pages carry structured data. Language models can extract the rest, but v
 - [Amazon Berkeley Objects](https://arxiv.org/abs/2110.06199): 147,702 product listings with metadata and 7,953 3D models.
 - [schema.org Product](https://schema.org/Product): Standard fields for weight, size and material on product pages.
 - [Google product data rules](https://support.google.com/merchants/answer/6386198): Google Merchant Center rules for the structured data that shops publish on product pages.
-- [IKEA-Manual](https://cs.stanford.edu/~rcwang/projects/ikea_manual): 102 IKEA objects with parts and assembly plans.
+- [IKEA-Manual](https://cs.stanford.edu/~rcwang/projects/ikea_manual/): 102 IKEA objects with parts and assembly plans.
 - [IKEA Manuals at Work](https://arxiv.org/abs/2411.11409): Links IKEA manuals, 3D parts and assembly videos.
 
 ## Rebuild its geometry

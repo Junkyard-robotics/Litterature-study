@@ -3687,7 +3687,7 @@
    "topic": "Datasets",
    "priority": "core",
    "name": "IKEA-Manual",
-   "url": "https://cs.stanford.edu/~rcwang/projects/ikea_manual",
+   "url": "https://cs.stanford.edu/~rcwang/projects/ikea_manual/",
    "summary": "102 IKEA objects with parts and assembly plans."
   },
   {
@@ -3750,7 +3750,7 @@
    "topic": "Standards and vocabularies",
    "priority": "useful",
    "name": "RobMoSys",
-   "url": "https://robmosys.eu/",
+   "url": "https://cordis.europa.eu/project/id/732410",
    "summary": "European project on composing robots from models."
   },
   {
