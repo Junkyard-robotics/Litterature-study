@@ -2514,8 +2514,12 @@
   url: https://arxiv.org/abs/2607.15058
   topic: '12'
   priority: useful
-  read: abstract
-  summary: Matches and aligns CAD models to objects in photos without training on them.
+  read: full
+  summary: Aligns a given CAD model to an object in a single photo (rotation, position and scale), learning geometry-aware features from images with object coordinates and matching them with a geometry-consistent algorithm. Its main results start from CAD models retrieved by another method.
+  result: On ScanNet25k it reaches 32.8% category and 42.6% instance alignment accuracy, 9.7 and 12.5 points above the best zero-shot baseline (ZeroCAD), and above the pose-supervised methods it is compared with. Its own fully zero-shot retrieval of the right CAD model reaches 5.5% instance accuracy on the same set.
+  limits: The method aligns a CAD model that is already chosen; the authors call retrieval a major open bottleneck. It is weakly supervised, not training-free. Results are on indoor scenes (ScanNet25k and a second split), not mechanical parts.
+  read_on: '2026-12-15'
+  version: arXiv v2
   code: snt-arg/SUFLECA
 - id: roca
   short: ROCA

@@ -49,8 +49,8 @@ By topic, then by importance. Papers are then sorted newest first, and repositor
 
 ## How far each paper was read
 
-- **In full:** 65 papers.
-- **Abstract:** 93. The description comes from the abstract.
+- **In full:** 66 papers.
+- **Abstract:** 92. The description comes from the abstract.
 - **Notes:** 39. Title, authors and link were checked. The description comes from earlier notes, a page about the paper or general knowledge.
 
 Read a paper in full before a decision depends on it.

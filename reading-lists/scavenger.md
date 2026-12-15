@@ -6,7 +6,7 @@ The same sources, ordered by the steps of turning an object into a robot part.
 
 A photo finds the product. Matching it to an exact CAD model is still weak.
 
-- [SUFLECA](https://arxiv.org/abs/2607.15058): Matches and aligns CAD models to objects in photos without training on them.
+- [SUFLECA](https://arxiv.org/abs/2607.15058): Aligns a given CAD model to an object in a single photo (rotation, position and scale), learning geometry-aware features from images with object coordinates and matching them with a geometry-consistent algorithm. Its main results start from CAD models retrieved by another method.
 - [ROCA](https://arxiv.org/abs/2112.01988): Retrieves and aligns a CAD model from a single image.
 - [snt-arg/SUFLECA](https://github.com/snt-arg/SUFLECA): Aligns CAD models to objects in photos.
 
