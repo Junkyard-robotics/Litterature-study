@@ -11,7 +11,7 @@ Data hosted outside GitHub.
 | [3DDogs dataset](https://cvssp.org/data/3DDogs/) | Core | Dogs on a walkway with optical motion capture. Non-commercial. |
 | [BYU flat spring data](https://scholarsarchive.byu.edu/data/107/) | Core | Force and displacement files for five flat spring types. CC BY 4.0. |
 | [BYU parallel-guiding scaling data](https://scholarsarchive.byu.edu/data/74/) | Core | Force, displacement and strain of compliant parallel guides at several sizes. CC BY 4.0. |
-| [IKEA-Manual](https://cs.stanford.edu/~rcwang/projects/ikea_manual) | Core | 102 IKEA objects with parts and assembly plans. |
+| [IKEA-Manual](https://cs.stanford.edu/~rcwang/projects/ikea_manual/) | Core | 102 IKEA objects with parts and assembly plans. |
 | [LINKS on Hugging Face](https://huggingface.co/datasets/ahn1376/LINKS-10M) | Core | 10 million planar linkages with their curves. |
 | [MV-SyDog](https://cvssp.org/data/MVSyDog/) | Core | 1,000 synthetic dog clips from several cameras with 3D pose. Non-commercial. |
 | [EngDesign tasks](https://huggingface.co/datasets/opt1zer/EngDesign) | Useful | Engineering design tasks with simulation grading. |
@@ -40,7 +40,7 @@ Read these before fixing a schema.
 | [NASA-STD-5017B](https://ntrs.nasa.gov/citations/20220014671) | Core | NASA requirements for designing and verifying mechanisms. |
 | [EU Digital Product Passport](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en) | Useful | Coming rules for product data, furniture later. |
 | IFToMM terminology | Useful | Multilingual dictionary of mechanism terms. |
-| [RobMoSys](https://robmosys.eu/) | Useful | European project on composing robots from models. |
+| [RobMoSys](https://cordis.europa.eu/project/id/732410) | Useful | European project on composing robots from models. |
 | [EEB briefing on Digital Product Passports](https://eeb.org/wp-content/uploads/2026/03/Joint-paper-Everything-you-need-to-know-about-DPPs-March-2026.pdf) | Context | March 2026 briefing by environmental groups on what the passports will contain and when. |
 
 ## Solvers and documentation
