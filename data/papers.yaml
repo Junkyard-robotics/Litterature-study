@@ -1513,8 +1513,21 @@
   url: https://doi.org/10.3389/fmech.2026.1968837
   topic: 08
   priority: core
-  read: notes
-  summary: Argues that AI needs the reasoning behind designs, not only the finished designs.
+  read: full
+  summary: A hypothesis paper arguing that AI-assisted design of physical machines is held back mainly by the lack
+    of recorded, cross-domain design rationale (Layer 1), not by model capability, and that intelligence in mechatronics
+    has been applied to the product rather than the design process. It supports this with a classification of definitional
+    sources, a worked question-options-criteria reconstruction of an offshore-crane actuation decision by the author,
+    a positioning against related work, a four-question research agenda and stated falsification conditions.
+  result: 'In a single-coder classification of 12 defining mechatronics sources (Table 1), none attaches ''intelligent''
+    to the design process: 7 attach it to the product or its control, 1 to the discipline, and 4 do not use the
+    term, which the author offers as an illustration, not a statistical finding.'
+  limits: The paper is conceptual and states that its three-layer model, the Table 1 coding and the offshore-crane
+    reconstruction are the author's own and unvalidated, that the evidence for codifying knowledge helping an AI
+    agent is adjacent-domain only (direct test left to RQ3), and that the crane reconstruction does not show an
+    agent can yet produce or reason over such rationale.
+  read_on: '2026-12-15'
+  version: published (open access)
   code: null
 - id: questions-options-and-criteria
   short: Questions, Options, and Criteria
@@ -1537,8 +1550,19 @@
   url: https://doi.org/10.1017/dsj.2024.19
   topic: 08
   priority: core
-  read: notes
-  summary: Links each design feature to the requirement it serves and the evidence for it.
+  read: full
+  summary: The paper analyses engineering design reports from student teams and a few industry projects to see what
+    information goes into design rationale. From the coding it derives a framework in which a rationale names a
+    feature, the specification it must meet, and the evidence for it, and proposes this as a light structure for
+    writing rationale that could also help automated extraction or AI-generated rationale.
+  result: In 28 student reports (116 students, 846 pages), 22 reports (79%) held 109 rationale segments coded as
+    communicating clearly while 27 reports (96%) held 115 segments coded as missing information, and clear rationales
+    were those that linked a feature, a specification and evidence.
+  limits: The corpus is a convenience sample of student reports from one university plus a few industry reports,
+    and the paper states that its hypotheses that FSE-structured rationales are more cohesive and rated higher are
+    still untested (future work).
+  read_on: '2026-12-15'
+  version: published (open access)
   code: null
 - id: a-functional-basis-for-engineering-design
   short: A Functional Basis for Engineering Design
@@ -1549,8 +1573,17 @@
   url: https://doi.org/10.1007/s00163-001-0008-3
   topic: 08
   priority: core
-  read: notes
-  summary: Standard vocabulary of functions and flows for describing what a mechanical part does.
+  read: full
+  summary: The paper merges two independently built vocabularies for describing what a product does (the NIST function/flow
+    taxonomies and the Stone and Wood functional basis) into one three-level set of function and flow terms with
+    definitions and correspondent synonyms. It also gives a procedure for adding future terms.
+  result: The reconciled functional basis has 3 class flows and 8 class functions, with 42 flow terms and 53 function
+    terms; of the 53 function terms, 46 appear in the NIST taxonomy and 47 in the original Stone and Wood basis.
+  limits: Validation is thin and mostly anecdotal (modeling of NIST power tools and artifacts, and Ford Design for
+    Six Sigma use), the paper itself expects the basis to keep evolving through use, and it covers electro-mechanical
+    device functions only, not user functions.
+  read_on: '2026-12-15'
+  version: NIST Technical Note 1447 (2002)
   code: null
 - id: ontology-of-engineering-functions
   short: Ontology of Engineering Functions
@@ -1585,20 +1618,40 @@
   url: https://arxiv.org/abs/2401.02400
   topic: 09
   priority: core
-  read: abstract
-  summary: One model for over 100 quadruped species that rebuilds an animal in 3D from a single photo.
+  read: full
+  summary: 3D-Fauna trains one deformable, skinned 3D model on 2D Internet images of 128 quadruped species, using
+    a small learned bank of base shapes tied to self-supervised image features. From one photo it predicts an articulated,
+    textured mesh in seconds, and it handles rare species better than category-specific methods such as MagicPony.
+  result: On PASCAL VOC horses, 3D-Fauna reaches KT-PCK@0.1 of 0.539 versus 0.429 for MagicPony, and it also leads
+    on PASCAL (0.782 vs none for MagicPony), APT-36K (0.841 vs 0.756) and Animal3D (0.901 vs 0.867) PCK@0.1, using
+    per-category keypoint regression from mesh vertices.
+  limits: It covers only quadrupeds sharing one skeleton, needs lightly curated training images, and still fails
+    on very deformable animals such as cats and squirrels and on left/right leg confusion in side views (Conclusions,
+    A.6).
+  read_on: '2026-12-15'
+  version: arXiv v2
   code: 3DAnimals/3DAnimals
 - id: mocapanything-v2
   short: MoCapAnything V2
   title: 'MoCapAnything V2: End-to-End Motion Capture for Arbitrary Skeletons'
   authors: Gong et al.
   year: 2026
-  venue: arXiv; SIGGRAPH Asia 2026
+  venue: arXiv; ACM Transactions on Graphics 2026
   url: https://arxiv.org/abs/2604.28130
   topic: 09
   priority: core
-  read: abstract
-  summary: End-to-end motion capture from one video onto any skeleton, predicting rotations directly.
+  read: full
+  summary: MoCapAnything V2 predicts joint rotations for an arbitrary rigged skeleton from monocular video in a
+    single trainable pipeline (video to 3D pose to rotation). A reference pose-rotation pair from the target asset
+    fixes the rotation axes, a skeleton-aware attention module serves both stages, and the mesh step of V1 is dropped.
+  result: On Truebones Zoo and Objaverse, the end-to-end model cuts mean rotation angle error from about 17 degrees
+    (V1, factorized pipeline with analytical IK) to about 10 degrees, reaching 6.54 degrees on Zoo-Unseen skeletons
+    (10.73 Seen, 14.38 Rare), with about 20x faster inference than mesh-based pipelines.
+  limits: Authors state that unnatural retargeting (e.g. bird flapping onto a dog) drifts toward typical poses,
+    severe occlusion remains hard because no fixed anatomical or mesh priors are used, and the animal training set
+    has only about 1,000 sequences; skeletons must be single-root trees up to 150 joints.
+  read_on: '2026-12-15'
+  version: arXiv v4
   code: phongdaot/MocapAnything
 - id: mocapanything
   short: MoCapAnything
@@ -1609,8 +1662,20 @@
   url: https://arxiv.org/abs/2512.10881
   topic: 09
   priority: core
-  read: abstract
-  summary: 'First version: predicts 3D joint paths, then solves rotations by inverse kinematics.'
+  read: full
+  summary: A framework that takes a monocular video plus any rigged 3D asset (skeleton, mesh, rendered images) and
+    produces rotation-based animation (e.g. BVH) for that asset. It first predicts 3D joint trajectories with a
+    reference-conditioned transformer using a reconstructed 4D mesh, then recovers joint rotations with a lightweight
+    constraint-aware IK stage; it also releases a reorganised Truebones Zoo set of 1,038 clips.
+  result: On the Truebones Zoo test split (60 clips, ground-truth meshes used as input), the model reaches MPJPE
+    1.06 / 1.28 / 1.76 cm on seen / rare / unseen species versus 3.98 / 3.58 / 7.42 cm for the best adapted baseline
+    (GLoT), measured on 3D joint positions before IK.
+  limits: Main quantitative tables score joint positions with ground-truth meshes rather than predicted ones, rotation
+    accuracy after IK is only a single supplementary figure, and the authors state it depends on a pretrained image-to-3D
+    reconstructor, needs a rig with known joints, works in camera space without physics or contact reasoning, and
+    has no directly comparable baselines for retargeting.
+  read_on: '2026-12-15'
+  version: arXiv v2
   code: null
 - id: orma
   short: ORMA
@@ -1621,9 +1686,21 @@
   url: https://arxiv.org/abs/2609.37986
   topic: 09
   priority: core
-  read: abstract
-  summary: Rebuilds a quadruped's shape and motion from one video without training, keeping shape and pose separate.
-    Adds a synthetic benchmark, PAW4D.
+  read: full
+  summary: ORMA is a training-free optimization pipeline that builds an instance-specific 3D shape of an animal
+    from a reference frame with a generative 3D model, registers it to the SMAL+ quadruped model, then fits per-frame
+    pose against estimated camera poses and refines with DINO correspondences and temporal smoothing to get motion
+    in a world frame. It also introduces PAW4D, a synthetic benchmark of 115 videos (51 dog, 47 fox, 13 puma, 4
+    bear) with ground-truth meshes and cameras.
+  result: With estimated (MegaSaM) cameras on PFERD horses, ORMA reaches IoU3D 0.348 and Chamfer 0.149 versus the
+    best baseline's 0.204 and 0.407 (AniMer); on the PAW4D synthetic benchmark (109 sequences) it has the best 2D
+    metrics (IoU 0.714, PSNR 22.26) but only a marginal IoU3D lead (0.215 vs 0.212) and a Chamfer (0.045) that is
+    worse than 3D Fauna (0.040).
+  limits: The paper states ORMA needs the animal to fit the SMAL+ quadruped topology (birds and aquatic animals
+    unsupported), depends on accurate camera estimates, does not model severe occlusion, and uses linear blend skinning
+    that cannot capture strong non-rigid deformation.
+  read_on: '2026-12-15'
+  version: arXiv v1
   code: null
 - id: superanimal
   short: SuperAnimal
@@ -1634,8 +1711,18 @@
   url: https://arxiv.org/abs/2203.07436
   topic: 09
   priority: core
-  read: abstract
-  summary: Pretrained keypoint models that work across many quadruped species without new labels.
+  read: full
+  summary: SuperAnimal is a method that merges differently labeled animal pose datasets into one shared keypoint
+    space and trains pretrained models (TopViewMouse and Quadruped, covering over 45 species) that can be used without
+    labels. The paper also gives fine-tuning with memory replay and unsupervised video adaptation, and reports 10
+    to nearly 100 times better data efficiency than ImageNet transfer learning when fine-tuned.
+  result: The SuperAnimal-Quadruped model (top-down HRNet-w32), used zero-shot with no training on the benchmark,
+    reaches 0.228 normalized error on Horse-10 (an AP-10K-trained model gets 0.287), 84.6 mAP on AnimalPose (86.9
+    for fully supervised HRNet-w32) and 68.0 mAP on AP-10K, with leave-one-out training and ground-truth boxes.
+  limits: The models cover only top-view lab mice and side-view quadrupeds, and the model card says they are not
+    suitable for other species, other camera views or videos that look very different from the training data.
+  read_on: '2026-12-15'
+  version: arXiv v4
   code: DeepLabCut/DeepLabCut
 - id: anipose
   short: Anipose
@@ -1646,8 +1733,21 @@
   url: https://doi.org/10.1016/j.celrep.2021.109730
   topic: 09
   priority: core
-  read: notes
-  summary: Toolkit that turns several calibrated camera views into 3D animal poses.
+  read: full
+  summary: Anipose is an open-source Python toolkit that builds on DeepLabCut 2D keypoints and adds multi-camera
+    calibration with bundle adjustment, 2D and 3D filters, spatiotemporal regularized triangulation, and a batch
+    pipeline to produce 3D poses. It is evaluated against a precision calibration board and on mouse, fly and human
+    (Human 3.6M) data, and used to study fly leg kinematics.
+  result: On a precision-made ChArUco board filmed by 6 cameras, more than 90% of Anipose pose estimates were within
+    20 um in length and 1 degree in angle of the true dimensions, and on withheld animal frames (mouse, fly, human)
+    joint angle error was under 16 degrees in over 90% of frames and joint position error under 18 pixels in over
+    90% of frames.
+  limits: The authors state that tracking is limited by video quality and by network errors that are correlated
+    across views or persist in time on unseen poses, that calibration should be under 3 px reprojection error, and
+    that filters did not help on the 2-camera mouse dataset; accuracy was only tested on animal and human tracking,
+    not robots or mechanisms.
+  read_on: '2026-12-15'
+  version: published (NIH author manuscript)
   code: lambdaloop/anipose
 - id: deeplabcut
   short: DeepLabCut

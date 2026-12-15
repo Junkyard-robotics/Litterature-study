@@ -31,7 +31,7 @@ What the papers in this repository say together. Most were read as abstracts onl
 
 ## Animal motion
 
-**Video to a moving skeleton is improving fast.** [ORMA](https://arxiv.org/abs/2609.37986) needs no training and separates shape from pose. [MoCapAnything V2](https://arxiv.org/abs/2604.28130) predicts joint rotations for any skeleton. Both are 2026 preprints. ORMA is limited to quadrupeds. The abstracts read here do not show results on insects or spiders.
+**Video to a moving skeleton is improving fast.** [ORMA](https://arxiv.org/abs/2609.37986) needs no training and separates shape from pose. [MoCapAnything V2](https://arxiv.org/abs/2604.28130) predicts joint rotations for any skeleton. ORMA is limited to quadrupeds. The full texts of both show no results on insects or spiders.
 
 **Fewer motors is a documented option.** [Stella 2025](https://doi.org/10.1038/s42256-025-00988-x) turns coordination patterns measured in animals into mechanical couplings, and the robot needs four motors. [Moro 2013](https://doi.org/10.1007/s00422-013-0551-9) reduces the walk, trot and gallop of one horse to four patterns per gait. [Liu 2020](https://doi.org/10.1115/1.4045689) couples hip and knee with a six-bar linkage. These are partial answers: none goes from a video of any animal to a chosen mechanism.
 
