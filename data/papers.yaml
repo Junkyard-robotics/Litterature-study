@@ -54,9 +54,19 @@
   url: https://arxiv.org/abs/2610.17881
   topic: '01'
   priority: core
-  read: abstract
-  summary: Measures how well multimodal models capture mechanical requirements, proposes metrics to run before fabrication,
-    and lets an agent revise motion and reward from rollouts.
+  read: full
+  summary: The paper asks whether an AI agent can turn user intent into a working robot. For the body it asks GPT
+    variants to generate a gorilla, scores each design with 23 pre-fabrication checks, and prints one corrected
+    design. For behavior, RoboForge generates a reference motion and reward, trains a policy, and lets the agent
+    revise the motion, reward or both from rollouts.
+  result: Averaged over 19 tasks on four robots (Go2, MicroDuck, generated Ostrich and Gorilla) with at most three
+    training trials per task, RoboForge's user rating is 3.97 (n=57), against 3.60 for one-shot motion and 2.10
+    for Eureka-style reward refinement.
+  limits: The embodiment study scores one gorilla design per GPT variant on 23 checks and the authors manually fixed
+    the remaining issues before printing, and hardware validation covers only one robot (8-DoF Gorilla, walking
+    and hand-waving) with no reported real-world success numbers.
+  read_on: '2026-12-15'
+  version: arXiv v1
   code: null
 - id: robotdesigngpt
   short: RobotDesignGPT
@@ -116,9 +126,20 @@
   url: https://arxiv.org/abs/2611.23855
   topic: '01'
   priority: core
-  read: abstract
-  summary: Benchmark where coding agents design a robot and its program from standard parts, and simulated passes
-    are built for real. 135 robots were built; 66% of simulated passes held.
+  read: full
+  summary: RoboBuilder is a benchmark in which four frontier coding agents design a robot's hardware (standard parts
+    plus one 3D-printed part) and program for ten obstacles at three levels, with every simulated pass built by
+    hand and run on a physical course. The authors also show that real failure videos let an agent correct its simulator
+    and redesign, which closes much of the sim-to-real gap.
+  result: With public part data, none of 15 initial simulated passes crossed the real course (0/15); after the agent
+    fitted its simulator to measurements and videos, 66% (57 of 86) of simulated passes on new designs crossed for
+    real (77% level 1, 68% level 2, 42% level 3), and one round of video-driven redesign cut level-1/2 real failures
+    by 72% (18 to 5).
+  limits: Only simulated passes were built (designs that fail in simulation were never tested for real), each design
+    was built once and each agent ran each task once, redesigns were tested on the same course as the failure (recovery,
+    not transfer), and the learned simulator is fitted from limited observations so some parameters are not identifiable.
+  read_on: '2026-12-15'
+  version: arXiv v1
   code: null
 - id: mobilecopilot
   short: MobileCopilot
@@ -129,9 +150,19 @@
   url: https://arxiv.org/abs/2611.38523
   topic: '01'
   priority: core
-  read: abstract
-  summary: A domain-specific language and compiler for mobile robots. An agent searches a component library, writes
-    a program, and fixes it from compiler errors.
+  read: full
+  summary: MobileDSL is a single language covering robot structure, environment, behavior and evaluation; its compiler
+    assembles the robot and derives controller and navigation settings from one program. MobileCopilot is a coding
+    agent that retrieves library components, writes MobileDSL, and revises from compiler diagnostics; it is compared
+    with directly writing ROS/Gazebo files on 50 tasks, with ablations of each sub-language.
+  result: With three agent/model setups on a 50-task benchmark in simulation, system execution success (the robot
+    completes the behavior defined in its own generated program) was 74/82/64% with MobileDSL versus 24/40/22% with
+    direct ROS/Gazebo authoring, a gain of 42-50 percentage points, at roughly 33-61% lower API cost.
+  limits: Execution is judged against the generated program rather than an independent specification of the request,
+    agents had no simulation feedback during authoring, coverage is bounded by the annotated component library,
+    and the hardware demos are qualitative with no repeated trials.
+  read_on: '2026-12-15'
+  version: arXiv v1
   code: null
 - id: llms-for-model-based-robot-design
   short: LLMs for Model-Based Robot Design
@@ -352,8 +383,21 @@
   url: https://doi.org/10.1109/tro.2018.2830419
   topic: '02'
   priority: core
-  read: notes
-  summary: Searches combinations of modular parts to reach a motion given at a high level.
+  read: full
+  summary: The paper presents a method that takes end-effector and body trajectories as input and searches over
+    combinations of modular parts (Dynamixel servos and 3D-printed connectors) with A*. Its heuristic augments a
+    partial design with an idealised virtual end effector and uses how much that virtual part must contribute as
+    the cost-to-go. It generates manipulators and legged robots and fabricates two legged robots (Puppybot, Tetrabot)
+    that walked.
+  result: With the hybrid-device (virtual end effector) heuristic, A* found the optimal kit-based design after 165
+    to 13,203 expanded nodes on five tasks (3 manipulators with 5, 5 and 6 servos; a 14-servo Puppybot and a 16-servo
+    Tetrabot), where breadth-first search hit the node limit without a feasible design on four of the five (all
+    but Puppybot) and an error-based heuristic failed on the three manipulators.
+  limits: It treats only kinematic capability (dynamics and torques are left as future work), designs each robot
+    for a single motion plan, and its heuristic is not shown to be admissible, so optimality of the found designs
+    rests on exhaustive enumeration up to a node limit rather than proof.
+  read_on: '2026-12-15'
+  version: author manuscript (ETH CRL)
   code: null
 - id: beyond-the-monotone-case
   short: Beyond the Monotone Case
@@ -1711,8 +1755,19 @@
   url: https://doi.org/10.15607/RSS.2020.XVI.064
   topic: '10'
   priority: core
-  read: notes
-  summary: Maps dog motion capture onto a quadruped robot and trains policies that transfer to hardware.
+  read: full
+  summary: Pipeline that retargets dog motion-capture clips (and artist animations) to a Laikago quadruped by inverse
+    kinematics, trains imitation policies with PPO in PyBullet under randomized dynamics, then adapts a latent dynamics
+    code on hardware with advantage-weighted regression. It yields gaits and turns on the real robot, with adaptation
+    clearly helping the more dynamic skills.
+  result: On the real 18-DoF Laikago, the adaptive policy after about 50 real-world adaptation trials reaches a
+    normalized return of 0.827 on Dog Pace versus 0.350 for the domain-randomized (robust) policy and 0.128 for
+    no randomization (15 trials per method); the Dog Trot policy reaches 1.08 m/s against 0.84 m/s for the manufacturer's
+    fastest gait.
+  limits: The authors say hardware and algorithmic limits kept them from learning larger jumps and runs, and the
+    learned behaviors are less stable than the best manually designed controllers.
+  read_on: '2026-12-15'
+  version: arXiv v3
   code: erwincoumans/motion_imitation
 - id: slomo
   short: SLoMo
@@ -1723,8 +1778,19 @@
   url: https://arxiv.org/abs/2304.14389
   topic: '10'
   priority: core
-  read: abstract
-  summary: Takes casual videos of animals or people to motions a real quadruped can execute.
+  read: full
+  summary: A three-stage pipeline that reconstructs 3D key-point motion from monocular video of animals or humans,
+    optimizes a dynamically feasible contact-implicit reference for a legged robot, and tracks it with a contact-implicit
+    MPC. It is shown on a Go1 quadruped on hardware and an Atlas humanoid in simulation, with a brief comparison
+    against an RL imitation policy.
+  result: SLoMo turns monocular casual videos (dog reach 5.0 s, cat pace 3.0 s, dog CPR 0.65 s reference trajectories)
+    into motions run on a Unitree Go1 on hardware, with MPC at 100 Hz and a 0.15 s horizon, and into two humanoid
+    motions (stretching 3.8 s, jumping jacks 1.5 s) on Atlas in simulation only.
+  limits: The paper uses point-foot simplified dynamics, reconstruction takes about eight hours per one-minute video
+    on 8 RTX 3080 GPUs, the character is scaled by hand to the robot, the humanoid is simulation only, and the results
+    are qualitative demos with no success rates or tracking-error numbers.
+  read_on: '2026-12-15'
+  version: arXiv v2
   code: johnzhang3/SLoMo
 - id: rl-from-wild-animal-videos
   short: RL from Wild Animal Videos
@@ -1747,8 +1813,18 @@
   url: https://arxiv.org/abs/2609.01823
   topic: '10'
   priority: core
-  read: abstract
-  summary: Rebuilds quadruped motion from web video, then generates motion from text and an image. Introduces AiM3D.
+  read: full
+  summary: Kirin builds AiM3D by re-fitting SMAL quadruped pose and global translation to about 30k in-the-wild
+    AiM videos and captioning each clip with a vision-language model. It then trains an MDM-based diffusion model
+    that takes text plus an image to generate quadruped motion, and rigs that motion onto an image-to-3D mesh.
+  result: On the AiM3D test split (230 sequences), the text+image Kirin model reaches R-Precision Top-1 0.043 versus
+    0.029 for AniMo trained on its own AniMo4D data (and 0.029 for AniMo retrained on AiM3D), and the text-only
+    variant reaches 0.032.
+  limits: AiM3D motion is pseudo-ground-truth reconstructed from monocular video (86 of 100 sampled test reconstructions
+    judged satisfactory), with depth ambiguity, foot sliding or floating, no tail modelling, and no physical constraints,
+    so it is not a measured or physics-checked motion set.
+  read_on: '2026-12-15'
+  version: arXiv v1
   code: null
 - id: animal-in-motion
   short: Animal-in-Motion
@@ -1759,8 +1835,21 @@
   url: https://arxiv.org/abs/2511.01169
   topic: '10'
   priority: core
-  read: abstract
-  summary: Pipeline that mined 30,000 quadruped clips, plus a benchmark of 230 checked sequences.
+  read: full
+  summary: Describes an automated YouTube mining and processing pipeline (GPT-made queries, shot splitting, CLIP
+    filtering, Grounded-SAM-2 tracking, crops plus keypoints, masks, depth, flow and occlusion boundaries) for quadruped
+    video. It also offers Animal-in-Motion, a human-accepted 4D reconstruction benchmark, evaluates SMALify, AniMer
+    and 3D-Fauna on it, and adds a sequence-optimized baseline, 4D-Fauna.
+  result: The pipeline produced 29,979 object-centric animal clips (2,046,414 frames) from 23 categories scraped
+    from YouTube, and on the 230-sequence (11,061-frame) AiM benchmark the model-based SMALify scores best on all
+    2D metrics (silhouette IoU 0.867, PCK@0.1 0.954) while the authors' model-free 4D-Fauna beats 3D-Fauna on every
+    metric (IoU 0.814 vs 0.670, PCK@0.1 0.664 vs 0.470).
+  limits: The authors state that the auto-processed data still needs manual validation for the benchmark and that
+    the 2D projection metrics (IoU, PCK, keypoint transfer) cannot fully capture 3D quality, and that 4D-Fauna has
+    only limited temporal coherence; no 3D ground truth or mechanics/robotics use is evaluated, and original RGB
+    frames are not released (only masks, depth, keypoints, etc.).
+  read_on: '2026-12-15'
+  version: arXiv v1
   code: briannlongzhao/Animal-in-Motion
 - id: 3ddogs
   short: 3DDogs
@@ -1771,8 +1860,19 @@
   url: https://arxiv.org/abs/2406.14412
   topic: '10'
   priority: core
-  read: abstract
-  summary: Benchmark of 3D dog pose from one camera, against optical motion capture.
+  read: full
+  summary: The paper presents a benchmark for 3D dog pose from a single image, built from an indoor optical-mocap,
+    RGBD and IMU capture of 37 usable dogs (143 valid recordings). The authors make a naturalised copy (3DDogs-Wild,
+    286 sequences, 12,940 frames) by inpainting the markers and adding generated backgrounds, then compare several
+    pose networks trained on each version, including transfer to Animal3D.
+  result: A D-Pose (DINOv2-S) model trained on the in-the-wild version (3DDogs-Wild) beat the same model trained
+    on the original mocap-condition video (3DDogs-Lab) on the out-of-domain Animal3D test set, with 2D PCK@0.15
+    of 68.39 versus 64.13 and 3D MPJPE of 149.54 versus 151.14 (both trained on an Animal3D-sized subset).
+  limits: The paper trains and tests only on dogs walking or trotting on one indoor walkway with one side of the
+    dog visible per pass, and the 3D results on Animal3D stay poor (MPJPE around 150), which the authors attribute
+    to keypoint mismatch and viewpoint differences.
+  read_on: '2026-12-15'
+  version: arXiv v1
   code: null
 - id: pferd
   short: PFERD
@@ -2525,8 +2625,20 @@
   url: https://doi.org/10.1007/s00422-013-0551-9
   topic: '10'
   priority: core
-  read: notes
-  summary: Reduces horse walk, trot and gallop to a few shared motion patterns and replays them on a quadruped robot.
+  read: full
+  summary: The authors run PCA on motion-capture joint trajectories of a horse walking, trotting and galloping,
+    and find that four primitives describe all three gaits, with similar shapes across gaits. They turn these primitives
+    into foot and servo trajectories for a small spring-legged quadruped, study how gait frequency affects speed,
+    and propose and test a walk/trot transition method.
+  result: Four PCA-derived kinematic motion primitives account for about 96-97% of the variance of each horse gait
+    (walk 97%, trot 96%, gallop 97%) and were replayed on a compliant quadruped robot, which walked and trotted
+    stably and made all flat-ground walk/trot transitions without falling, with the fastest trot 0.59 m/s (about
+    2.8 body lengths/s) at about 4 Hz after frequency scaling.
+  limits: Gallop on the robot was not satisfactory (stiff trunk, no spine motion, high torques and foot slippage,
+    only about 2 Hz and 0.2 m/s stable) so the walk/trot experiments carry the results, and the kMPs come from a
+    single horse (three averaged cycles per gait) mapped onto a small robot with different kinematics.
+  read_on: '2026-12-15'
+  version: author manuscript (pre-publication)
   code: null
 - id: closed-chain-planar-leg
   short: Closed-Chain Planar Leg
