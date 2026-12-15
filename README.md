@@ -66,9 +66,9 @@ Read [literature.json](literature.json) for every entry in one file. [references
 
 ## Add an entry
 
-1. Add it to `data/papers.yaml`, `data/repos.yaml` or `data/resources.yaml`. Write the description in your own words.
-2. Run `pip install pyyaml`, then `python scripts/build.py`.
-3. Commit the data and the rebuilt files together.
+1. Run `pip install pyyaml`, then `python scripts/add.py <arXiv, DOI or GitHub link> --topic 03`. It fills in title, authors, year and venue (or licence and last commit), and refuses a source that is already listed. For anything else, add the entry to `data/resources.yaml` by hand.
+2. Write the description in your own words in the new entry. It is left empty, and `python scripts/build.py --check` fails until you do.
+3. Run `python scripts/build.py`, then commit the data and the rebuilt files together.
 
 ## Licence
 
