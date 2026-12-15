@@ -19,13 +19,13 @@ What the papers in this repository say together. Most were read as abstracts onl
 
 ## Composition and the design loop
 
-**Three groups arrived at typed interfaces.** [AssemCAD](https://arxiv.org/abs/2607.05123) describes an assembly formally before drawing it. [ArtiCAD](https://arxiv.org/abs/2604.10992) decides joints through explicit connectors. [MobileCopilot](https://arxiv.org/abs/2611.38523) puts the checks in a compiler and reports 42 to 50 points more robots completing their task than writing the files directly. All three are 2026 preprints.
+**Three groups arrived at typed interfaces.** [AssemCAD](https://arxiv.org/abs/2607.05123) describes an assembly formally before drawing it. [ArtiCAD](https://arxiv.org/abs/2604.10992) decides joints through explicit connectors. [MobileCopilot](https://arxiv.org/abs/2611.38523) puts the checks in a compiler and reports 42 to 50 points higher execution success than writing ROS and Gazebo files directly, judged against the behaviour in the agent's own program. All three are 2026 preprints.
 
 **Selecting components has its own methods.** [Censi 2015](https://arxiv.org/abs/1512.08055) gives the theory of trading functions against resources. [Wilhelm 2025](https://arxiv.org/abs/2505.11624) applies a related idea to choosing compatible parts from a large catalogue. [Wilhelm 2026](https://arxiv.org/abs/2609.33423) has a language model write the engineering model, which a person can inspect, and a solver optimise it.
 
 **Closing the loop works.** The first demonstration used [simple trusses](https://arxiv.org/abs/2404.17525). A November 2026 preprint handles [more than a thousand CAD parameters](https://arxiv.org/abs/2611.26003) with nonlinear simulation and checks the result in a finer model. [MechCraft](https://arxiv.org/abs/2612.10499) found that measuring the geometry was what helped agents most.
 
-**Simulation still misleads.** In [RoboBuilder](https://arxiv.org/abs/2611.23855), 135 robots were built and 66% of simulated passes held in reality. Physical test records remain valuable however good the models become.
+**Simulation still misleads.** In [RoboBuilder](https://arxiv.org/abs/2611.23855), 135 robots were built. With public part data, none of 15 simulated passes held in reality. After the agent fitted its simulator to measurements and videos, 66% (57 of 86) did. This suggests physical test records remain valuable however good the models become.
 
 **Tools must prove their worth.** In [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401), agent skills raised the average pass rate in software tasks only from 76.6% to 76.9%. Of 98 skills, 92 showed no detectable effect, 4 helped clearly (up to 17.7 points) and 2 hurt (down to 17.0 points). This is a software result, but it supports measuring any agent tool with and without it.
 
@@ -33,9 +33,9 @@ What the papers in this repository say together. Most were read as abstracts onl
 
 **Video to a moving skeleton is improving fast.** [ORMA](https://arxiv.org/abs/2609.37986) needs no training and separates shape from pose. [MoCapAnything V2](https://arxiv.org/abs/2604.28130) predicts joint rotations for any skeleton. Both are 2026 preprints. ORMA is limited to quadrupeds. The abstracts read here do not show results on insects or spiders.
 
-**Fewer motors is a documented option.** [Stella 2025](https://doi.org/10.1038/s42256-025-00988-x) turns coordination patterns measured in animals into mechanical couplings, and the robot needs four motors. [Moro 2013](https://doi.org/10.1007/s00422-013-0551-9) reduces horse gaits to a few shared patterns. [Liu 2020](https://doi.org/10.1115/1.4045689) couples hip and knee with a six-bar linkage. These are partial answers: none goes from a video of any animal to a chosen mechanism.
+**Fewer motors is a documented option.** [Stella 2025](https://doi.org/10.1038/s42256-025-00988-x) turns coordination patterns measured in animals into mechanical couplings, and the robot needs four motors. [Moro 2013](https://doi.org/10.1007/s00422-013-0551-9) reduces the walk, trot and gallop of one horse to four patterns per gait. [Liu 2020](https://doi.org/10.1115/1.4045689) couples hip and knee with a six-bar linkage. These are partial answers: none goes from a video of any animal to a chosen mechanism.
 
-**Data is the constraint.** The best measured sets ([3DDogs](https://arxiv.org/abs/2406.14412), [PFERD](https://doi.org/10.1038/s41597-024-03312-1)) are non-commercial. Larger sets such as [Kirin's AiM3D](https://arxiv.org/abs/2609.01823) hold reconstructed motion, not measurements.
+**Data is the constraint.** The best measured sets ([3DDogs](https://arxiv.org/abs/2406.14412), [PFERD](https://doi.org/10.1038/s41597-024-03312-1)) are released for non-commercial research only, according to their data pages. Larger sets such as [Kirin's AiM3D](https://arxiv.org/abs/2609.01823) hold reconstructed motion, not measurements.
 
 ## Reusing everyday objects
 
