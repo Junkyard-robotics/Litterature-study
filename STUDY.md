@@ -23,7 +23,7 @@ What the papers in this repository say together. Most were read as abstracts onl
 
 **Selecting components has its own methods.** [Censi 2015](https://arxiv.org/abs/1512.08055) gives the theory of trading functions against resources. [Wilhelm 2025](https://arxiv.org/abs/2505.11624) applies a related idea to choosing compatible parts from a large catalogue. [Wilhelm 2026](https://arxiv.org/abs/2609.33423) has a language model write the engineering model, which a person can inspect, and a solver optimise it.
 
-**Closing the loop works.** The first demonstration used [simple trusses](https://arxiv.org/abs/2404.17525). A November 2026 preprint handles [more than a thousand CAD parameters](https://arxiv.org/abs/2611.26003) with nonlinear simulation and checks the result in a finer model. [MechCraft](https://arxiv.org/abs/2612.10499) found that measuring the geometry was what helped agents most.
+**Closing the loop works.** The first demonstration used [simple trusses](https://arxiv.org/abs/2404.17525). A November 2026 preprint handles [more than a thousand CAD parameters](https://arxiv.org/abs/2611.26003) with nonlinear simulation, and re-checks an earlier design in a higher-fidelity model of the full deployment. [MechCraft](https://arxiv.org/abs/2612.10499) found that measuring the geometry was what helped agents most.
 
 **Simulation still misleads.** In [RoboBuilder](https://arxiv.org/abs/2611.23855), 135 robots were built. With public part data, none of 15 simulated passes held in reality. After the agent fitted its simulator to measurements and videos, 66% (57 of 86) did. This suggests physical test records remain valuable however good the models become.
 
