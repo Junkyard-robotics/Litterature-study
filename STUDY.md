@@ -11,7 +11,7 @@ What the papers in this repository say together. Most were read as abstracts onl
 
 ## Mechanisms
 
-**Search by motion has strong foundations.** Older graphics work already went from a motion to a mechanism: [Zhu 2012](https://doi.org/10.1145/2366145.2366146) picks standard mechanisms for a toy, [Coros 2013](https://doi.org/10.1145/2461912.2461953) sizes linkages and gears from sketched curves, and [Ceylan 2013](https://doi.org/10.1145/2508363.2508400) starts from motion capture. Newer work relies on scale. [LINKS](https://arxiv.org/abs/2208.14567) supplies 100 million linkages, and [LInK](https://arxiv.org/abs/2405.20592) retrieves a close match among 10 million and then optimises it. [MechaFormer](https://arxiv.org/abs/2508.09005) skips retrieval and writes the mechanism directly.
+**Search by motion has strong foundations.** Older graphics work already went from a motion to a mechanism: [Zhu 2012](https://doi.org/10.1145/2366145.2366146) picks standard mechanisms for a toy, [Coros 2013](https://doi.org/10.1145/2461912.2461953) sizes linkages and gears from sketched curves, and [Ceylan 2013](https://doi.org/10.1145/2508363.2508400) starts from motion capture. Newer work relies on scale. [LINKS](https://arxiv.org/abs/2208.14567) supplies 100 million linkages, and [LInK](https://arxiv.org/abs/2405.20592) retrieves candidates from a subset of 10 million and then optimises them. [MechaFormer](https://arxiv.org/abs/2508.09005) skips retrieval and writes the mechanism directly.
 
 **Coverage is narrow.** These datasets hold planar linkages with one degree of freedom. Cams, flexures, belts and spatial mechanisms are mostly missing. [INGRID](https://arxiv.org/abs/2509.03842) (preprint) covers parallel mechanisms, and [Megaro 2017](https://doi.org/10.1145/3072959.3073636) covers compliant ones.
 
@@ -27,7 +27,7 @@ What the papers in this repository say together. Most were read as abstracts onl
 
 **Simulation still misleads.** In [RoboBuilder](https://arxiv.org/abs/2611.23855), 135 robots were built and 66% of simulated passes held in reality. Physical test records remain valuable however good the models become.
 
-**Tools must prove their worth.** In [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401), agent skills raised the average pass rate in software tasks only from 76.6% to 76.9%. The few useful ones supplied steps the agent would have skipped. This is a software result, but it supports measuring any agent tool with and without it.
+**Tools must prove their worth.** In [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401), agent skills raised the average pass rate in software tasks only from 76.6% to 76.9%. Of 98 skills, 92 showed no detectable effect, 4 helped clearly (up to 17.7 points) and 2 hurt (down to 17.0 points). This is a software result, but it supports measuring any agent tool with and without it.
 
 ## Animal motion
 
@@ -41,7 +41,7 @@ What the papers in this repository say together. Most were read as abstracts onl
 
 The [reading list](reading-lists/scavenger.md) orders these sources by step.
 
-**Designing from stock is well studied.** [ReLink](https://arxiv.org/abs/2506.19657), from ETH Zurich, designs linkages only from available parts and weighs accuracy against carbon cost. Its code is open. [Brütting 2019](https://doi.org/10.20898/j.iass.2019.202.033) does the same for building structures. A [2026 review](https://doi.org/10.1016/j.autcon.2026.106803) covers 142 publications on assigning irregular found objects to a design, all in construction.
+**Designing from stock is studied for structures, and little for mechanisms.** [ReLink](https://arxiv.org/abs/2506.19657), from ETH Zurich, designs linkages from an inventory of available parts (LEGO Technic beams in its demonstration) and lets the optimiser add new parts at a carbon cost, so accuracy is weighed against CO2. Its authors say they know of no earlier method for reusing parts in mechanisms. Its code is open. [Brütting 2019](https://doi.org/10.20898/j.iass.2019.202.033) does the same for building structures. A [2026 review](https://doi.org/10.1016/j.autcon.2026.106803) covers 142 publications on assigning irregular found objects to a design, all in construction.
 
 **Starting from the need finds more new uses.** [Chan and Lim 2023](https://doi.org/10.1287/mnsc.2022.4486) studied more than 3,000 IKEA hacks. Hackers who began with a problem gave a product a new function more often than those who began with the product. Experienced hackers and very modular products were exceptions.
 

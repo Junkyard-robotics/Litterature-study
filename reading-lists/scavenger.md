@@ -73,7 +73,7 @@ Adapters and add-on mechanisms are the best studied step.
 
 Stock-constrained design assigns available parts first, then adjusts the geometry.
 
-- [ReLink](https://arxiv.org/abs/2506.19657): Designs planar linkages only from an inventory of standard parts, and weighs path accuracy against carbon cost.
+- [ReLink](https://arxiv.org/abs/2506.19657): ReLink is a framework that generates planar linkages from a discrete inventory of reusable parts (LEGO Technic beams as a stand-in) and runs inverse design with black-box optimization to match a target coupler curve. It also adds a second objective, the CO2 footprint of any new parts, to expose accuracy versus carbon trade-offs.
 - [Form Follows Availability](https://doi.org/10.20898/j.iass.2019.202.033): Designs structures from a stock of existing elements.
 - [Truss Structures Through Reuse](https://doi.org/10.1016/j.istruc.2018.11.006): Assigns stock elements to a truss, then adjusts the geometry to fit them.
 - [Algorithmic Circular Design](https://doi.org/10.35789/fib.proc.0055.2021.cdsymp.p056): Compares algorithms that match a fixed stock of reused elements to a structure, with a timber case study.
@@ -85,7 +85,7 @@ Stock-constrained design assigns available parts first, then adjusts the geometr
 
 Suggestions work best at the moment a part is chosen.
 
-- [ecoEDA](https://doi.org/10.1145/3586183.3606745): Suggests salvaged electronic components while the designer draws a circuit.
+- [ecoEDA](https://doi.org/10.1145/3586183.3606745): ecoEDA is a plugin for the KiCad schematic editor that checks a library of parts taken from discarded devices and, as the designer places components, offers drop-in or ranked replacements from that library. It also manages the library (which device holds which part) and was evaluated in a user study.
 - [Mix&Match](https://arxiv.org/abs/2003.09169): Mixed reality tool to adapt repository models to the physical space.
 - [ShapeFindAR](https://arxiv.org/abs/2203.17211): Searches printable models by sketching in place.
 

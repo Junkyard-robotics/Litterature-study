@@ -18,6 +18,7 @@ NEED = {
     "resources": ["name", "topic", "priority", "summary"],
 }
 INTERNAL = {"use", "private", "origin"}
+FULL_READ = ("result", "limits", "read_on", "version")
 
 
 def read_yaml(path):
@@ -64,6 +65,8 @@ def check(data, meta, full):
                 errors.append(f"{name}: unknown priority {r.get('priority')}")
             if kind == "papers" and r.get("read") not in READ:
                 errors.append(f"{name}: unknown read level {r.get('read')}")
+            if kind == "papers" and r.get("read") == "full":
+                errors += [f"{name}: read is full but {f} is missing" for f in FULL_READ if r.get(f) in (None, "")]
             for value in {str(key(r)).lower(), str(r.get("url") or key(r)).lower().rstrip("/")}:
                 if value in seen:
                     errors.append(f"{name}: duplicate {value}")
@@ -92,12 +95,18 @@ def link(r):
     return f"[{name}]({r['url']})" if r.get("url") else name
 
 
+def what(r):
+    """Description, plus the result and limits of a paper that was read in full."""
+    extra = "".join(f"<br>**{h}:** {r[f]}" for f, h in (("result", "Result"), ("limits", "Limits")) if r.get(f))
+    return r["summary"] + extra
+
+
 def paper_page(topic, rows, full):
     out = [f"# {topic['title']}", "", topic["covers"] + ".", ""]
     for prio, name in PRIO.items():
         part = sorted((r for r in rows if r["priority"] == prio), key=lambda r: (-r["year"], r["short"].lower()))
         if part:
-            body = [[f"**{link(r)}**<br>{r['title']}. {r['authors']}, {r['venue']}", r["year"], r["summary"]] + ([r["use"]] if full else [])
+            body = [[f"**{link(r)}**<br>{r['title']}. {r['authors']}, {r['venue']}", r["year"], what(r)] + ([r["use"]] if full else [])
                     + [READ[r["read"]], f"[repo](https://github.com/{r['code']})" if r.get("code") else ""] for r in part]
             out += [f"## {name}", "", table(["Paper", "Year", "What it is"] + (["Use for Junkyard"] if full else []) + ["Read", "Code"], body), ""]
     return "\n".join(out + ["[Back to the index](../README.md)", ""])
