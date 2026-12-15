@@ -154,8 +154,9 @@ def readme(data, meta, full):
             "Read a paper in full before a decision depends on it.", "",
             "## Known limits", ""] + [f"- {x}" for x in meta["open"]]
     out += ["", "## For AI agents", "", "Read [literature.json](literature.json) for every entry in one file. [references.bib](references.bib) has the papers for a reference manager; check author lists before citing, because long ones are shortened.", "",
-            "## Add an entry", "", "1. Add it to `data/papers.yaml`, `data/repos.yaml` or `data/resources.yaml`. Write the description in your own words.",
-            "2. Run `pip install pyyaml`, then `python scripts/build.py`.", "3. Commit the data and the rebuilt files together.", "",
+            "## Add an entry", "", "1. Run `pip install pyyaml`, then `python scripts/add.py <arXiv, DOI or GitHub link> --topic 03`. It fills in title, authors, year and venue (or licence and last commit), and refuses a source that is already listed. For anything else, add the entry to `data/resources.yaml` by hand.",
+            "2. Write the description in your own words in the new entry. It is left empty, and `python scripts/build.py --check` fails until you do.",
+            "3. Run `python scripts/build.py`, then commit the data and the rebuilt files together.", "",
             "## Licence", "", "Code is Apache-2.0 and the list is CC BY 4.0. The works listed keep their own licences.", ""]
     return "\n".join(out)
 

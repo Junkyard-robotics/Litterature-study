@@ -13,4 +13,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
-      - run: python scripts/linkcheck.py >> "$GITHUB_STEP_SUMMARY"
+      - run: python scripts/linkcheck.py | tee -a "$GITHUB_STEP_SUMMARY"
